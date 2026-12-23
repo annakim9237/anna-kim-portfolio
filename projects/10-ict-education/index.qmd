@@ -1,7 +1,7 @@
 ---
 title: "ICT Education Impact Analysis (2017–2023)"
-subtitle: "How ICT Influences Educational Improvements in Underprivileged Countries"
-summary: "Quantitative modeling of ICT infrastructure, digital literacy, and learning outcomes using global datasets (2017–2023). [**Source Code (Git)**](https://github.com/annakim9237/ict-education-impact-2017-2023/tree/main)"
+subtitle: "Does ICT Access Improve Education in Underprivileged Countries?"
+summary: "Tested whether ICT access improves learning outcomes using UNESCO and ITU data (2017–2023), and showed where the available data is too thin to support a conclusion. [**Source Code (Git)**](https://github.com/annakim9237/ict-education-impact-2017-2023/tree/main)"
 index: 10
 categories: [ICT, Education, Research, Data Analysis]
 image: portfolio-thumbnail-10.png
@@ -20,7 +20,7 @@ image: portfolio-thumbnail-10.png
 This project investigates the question:
 "How does the use of Information and Communication Technology (ICT) contribute to the improvement of education for children in underprivileged countries between 2017 and 2023?"
 
-The study uses multidimensional datasets from UNESCO, ITU, and SDG4, conducting cross-country and time-series analyses. It explores how ICT accessibility, digital literacy skills, and infrastructural readiness influence learning outcomes. The research identifies meaningful relationships between ICT development and improvements in reading proficiency, math skills, school completion rates, and digital competencies.
+The study uses multidimensional datasets from UNESCO, ITU, and SDG4, conducting cross-country and time-series analyses. It explores how ICT accessibility, digital literacy skills, and infrastructural readiness influence learning outcomes. Correlation and regression analysis focused on Belarus and Kazakhstan, the two countries with continuous data from 2018 to 2022. The results went against the original hypothesis, and the data was too limited to draw a firm conclusion.
 
 ---
 
@@ -50,7 +50,7 @@ The digital divide remains a major obstacle for educational development in under
 - Python (pandas, numpy, matplotlib, seaborn)
 - Time-series visualization
 - Cross-regional comparison
-- Correlation and trend analysis
+- Correlation, regression, and trend analysis
 
 ---
 
@@ -106,26 +106,26 @@ Kor-Research-Paper-Final-ict-education-impact-2017-2023.docx
 - Youth aged 15–24 consistently show stronger digital skills than children under 15.
 - Basic digital competencies remain limited in many low-income countries.
 
-### Correlation Findings
+### Correlation and Regression Findings
 
-- Higher ICT accessibility correlates positively with improved learning outcomes.
-- However, causation cannot be confirmed due to data limitations.
-- Incomplete or inconsistent reporting reduces statistical robustness in some analyses.
+- In both Belarus and Kazakhstan, children in places without internet access showed better reading skills, the opposite of what I expected.
+- Some regressions were statistically significant, but each covered only about 4 years and 5 data points.
+- More than 50% of the values on lack of internet access were missing.
+- For these reasons, I treat the results as inconclusive rather than as evidence for or against ICT.
 
 ---
 
-## Policy Implications
+## Implications and Next Steps
 
-- Long-term investment in ICT infrastructure is essential for sustainable educational development.
-- Device distribution alone is not sufficient; structured digital literacy training is required.
-- Region-specific policy approaches are necessary, considering socioeconomic and infrastructural differences.
-- Improvements in national data reporting systems are needed to support more reliable analysis.
+- ICT and education indicators need more consistent collection across countries and years.
+- Future work should focus on one specific area of ICT, such as cloud computing in classrooms.
+- Field surveys and qualitative research can cover what the available numbers miss.
 
 ---
 
 ## Conclusion
 
-The project finds strong evidence that ICT positively influences educational outcomes in underprivileged countries. Enhanced digital literacy, improved internet access, and broader ICT availability correlate with higher reading and math proficiency as well as greater school completion rates. The results emphasize the importance of ICT as a transformative tool for educational equity, while also highlighting the need for targeted strategies, infrastructure investment, and better monitoring systems.
+The data did not support the hypothesis that ICT access improves learning outcomes, and the sample was too small to generalize from. The main finding is about the data itself: indicators on ICT and education are too sparse and incomplete in many countries for reliable quantitative analysis. Better and more consistent data collection has to come first.
 
 ---
 
@@ -142,6 +142,6 @@ jupyter notebook ict-for-underprivileged-education.ipynb
 
 ---
 
-## Academic Contribution
+## What I Learned
 
-This research provides comprehensive empirical evidence on how ICT development influences educational outcomes across underprivileged countries. It contributes to academic and policy discussions by presenting a multi-year, cross-regional quantitative evaluation based on internationally recognized indicators.
+Not every analysis confirms its hypothesis. This project taught me to check sample size and missing data before trusting a significant p-value, and to report an inconclusive result as it is.

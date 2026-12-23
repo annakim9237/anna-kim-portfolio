@@ -24,7 +24,7 @@ PySpark · AWS EC2 · AWS S3 · AWS Glue · AWS Athena · DuckDB · Polars · Py
 - Demonstrated effective multi-engine benchmarking for real-world big-data decision making.
 
 ## Impact
-This project showcases expertise in distributed data engineering, workflow optimization, and cloud-based analytics—core skills for large-scale ML and data engineering roles.
+This project showcases expertise in distributed data engineering, workflow optimization, and cloud-based analytics, core skills for large-scale ML and data engineering roles.
 
 ## Links
 - GitHub: will be added soon

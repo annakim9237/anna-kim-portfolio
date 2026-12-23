@@ -48,10 +48,10 @@ These institutions would use the platform to monitor patient well-being between 
 ### Launch Strategy
 Our proposed two-phase approach:
 
-1. **Phase 1 — Rapid Release:**  
+1. **Phase 1, Rapid Release:**  
    Deploy the core patient app (daily check-ins) and clinician dashboard (trend visualization & adherence tracking).  
 
-2. **Phase 2 — AI Enhancements:**  
+2. **Phase 2, AI Enhancements:**  
    Add pattern detection, early-warning risk scoring, and an escalation pathway supported by our emergency response prototype device.
 
 This approach prioritizes **time to value**, ensuring clinics receive immediate operational benefits while allowing for iterative upgrades.
@@ -83,10 +83,10 @@ This model aligns with the rapidly expanding U.S. behavioral health market and s
 
 ## Team Roles
 
-- **Erika Atoma (MS Data Science)** — Product & Software Development  
-- **Hyunjung Kim (MS Data Science)** — Product & Software Development  
-- **Maya Porter (BS Public Health)** — Public Health Research  
-- **Maulie Clermont (MS Biostatistics)** — Public Health Research  
+- **Erika Atoma (MS Data Science)**: Product & Software Development  
+- **Hyunjung Kim (MS Data Science)**: Product & Software Development  
+- **Maya Porter (BS Public Health)**: Public Health Research  
+- **Maulie Clermont (MS Biostatistics)**: Public Health Research  
 
 Each member contributed domain-specific knowledge ranging from software prototyping and AI/analytics design to clinical workflow analysis and evidence-based justifications.
 
@@ -94,7 +94,7 @@ Each member contributed domain-specific knowledge ranging from software prototyp
 
 ## Acknowledgements
 
-- **HealthTech 2025 Competition — American University**  
+- **HealthTech 2025 Competition, American University**  
 - **Department of Health Studies**  
 - **Veloric Center for Entrepreneurship**  
 - Faculty mentors and judges who provided feedback and evaluation throughout the competition.

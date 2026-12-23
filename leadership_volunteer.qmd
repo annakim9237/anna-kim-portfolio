@@ -13,16 +13,56 @@ title: "Volunteering & Leadership"
 ::: {.volunteer-grid}
 
 ::: {.volunteer-card}
-### Session Chair — IEEE Digital Platforms and Societal Harms (DPSH)
-**Washington, DC · Oct 14–15, 2024**  
+### Engagement Lead, Career Catalyst Scholarship
+**IEEE Computer Society · 2026**
+
+- Handle all communications with the 15 scholars in the 2026 cohort and join weekly team meetings.
+- Coordinated activities at Qualcomm headquarters in San Diego and moderated a technical panel.
+- Supported scholars at Hot Chips 2026 at Stanford University.
+:::
+
+::: {.volunteer-card}
+### Secretary, IEEE Young Professionals Washington DC
+**Washington, DC · Feb 2026 – Present**
+
+- Manage administrative operations and communications for the chapter.
+:::
+
+::: {.volunteer-card}
+### Presenter, 36th Robyn Rafferty Mathias Student Research Conference
+**American University · Mar 2026**
+
+- Individual presentation: Measuring Ethical Risks in AI-Generated News Using NLP with the UNESCO Ethics of AI Framework.
+- Team poster: AI Discourse at Scale: Topic, Sentiment, and Community Dynamics Across Reddit.
+:::
+
+::: {.volunteer-card}
+### IEEE Day Ambassador
+**American University · Oct 2025**
+
+- Organized and led a networking event connecting students and professionals in engineering and technology.
+:::
+
+::: {.volunteer-card}
+### Treasurer, American Statistical Association Student Chapter
+**American University · Fall 2024 – Spring 2025**
+
+- Managed the chapter budget and financial operations.
+:::
+
+::: {.volunteer-card}
+### Session Chair, IEEE Digital Platforms and Societal Harms (DPSH)
+**Washington, DC · Oct 14–15, 2024**
+
 - Chaired hybrid sessions (in-person + online) hosted at American University.  
 - Facilitated Q&A by preparing discussion questions and guiding post-talk dialogue.  
 - Coordinated session flow to ensure smooth timing and audience engagement.
 :::
 
 ::: {.volunteer-card}
-### Content Reviewer & Developer — AI Global Education Program
-**Seeds of Empowerment · 2025**  
+### Content Reviewer & Developer, AI Global Education Program
+**Seeds of Empowerment · 2025 – Present**
+
 - Contribute to AI teaching curriculum development for underserved students in developing countries (e.g., Kazakhstan).  
 - Review existing materials, propose new content ideas, and develop chapters focused on **statistics** and **data ethics**.  
 - Support accessible, culturally aware learning resources for global classrooms.
@@ -33,29 +73,48 @@ title: "Volunteering & Leadership"
 :::
 
 
+## Awards & Scholarships
+
+- **Outstanding Volunteer**, IEEE International Conference on Data Mining (ICDM), Nov 2025
+- **Career Catalyst Scholarship**, IEEE Computer Society, 2025
+- **AU Merit Grant**, American University, Aug 2025
+- **OTEFE Foundation Scholarship**, Aug 2025
+- **2nd Place, Sustainability Invent-o-thon**, American University, Apr 2024
+
 ## Volunteering & Community Engagement
 ::: {.timeline}
 ::: {.volunteer-grid}
 
 ::: {.volunteer-card}
-### Volunteer — To Do Toronto
-**Toronto · 2023–2024**  
+### Event Volunteer, IEEE Cloud Summit
+**Washington, DC · Jun 2026**
+
+- Built volunteer schedules across two days and multiple rooms, and updated them each night.
+- Helped run the evening networking events for students and young professionals.
+:::
+
+::: {.volunteer-card}
+### Volunteer, To Do Toronto
+**Toronto · 2023–2024**
+
 - Supported event operations for a major community media organization connecting culture, arts, and networking.  
 - Managed guest check-ins, coordinated logistics, and ensured smooth on-site execution.  
 - Assisted with post-event cleanup and organization to maintain efficient workflows.
 :::
 
 ::: {.volunteer-card}
-### International Volunteer — IVHQ & Maximo Nivel
-**Peru · Dec 2023**  
+### International Volunteer, IVHQ & Maximo Nivel
+**Peru · Dec 2023**
+
 - Volunteered for two weeks on community development projects, including school construction and small-scale agriculture support.  
 - Organized holiday events for children with special needs and seniors.  
 - Collaborated with long-term initiatives aimed at sustainable local impact.
 :::
 
 ::: {.volunteer-card}
-### Korean & Art Teaching — University Volunteer Program
-**Philippines · 2017**  
+### Korean & Art Teaching, University Volunteer Program
+**Philippines · 2017**
+
 - Taught Korean language and music for two weeks through a university-led volunteer program.  
 - Designed interactive lessons introducing Korean culture, basic language skills, and musical activities.  
 - Promoted participation and cross-cultural exchange through structured learning sessions.
@@ -63,7 +122,8 @@ title: "Volunteering & Leadership"
 
 ::: {.volunteer-card}
 ### School Construction & Child Support Volunteer
-**India · 2011**  
+**India · 2011**
+
 - Assisted with classroom setup and structural support in building a school for children in underprivileged areas.  
 - Led recreational and educational activities to support children’s learning and well-being.  
 - Strengthened my commitment to educational accessibility and community service.

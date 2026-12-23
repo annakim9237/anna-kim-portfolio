@@ -15,7 +15,7 @@ image: portfolio-thumbnail-05.png
 :::
 
 # Overview
-The rapid growth of large language models has enabled the generation of highly fluent but potentially misleading synthetic news. As generative AI becomes widely integrated into information ecosystems, the ethical risks embedded in AI-generated narratives—such as subtle fairness violations, toxic framing, biased claims, or manipulative persuasion—pose significant challenges for public trust, safety, and policy governance. Traditional toxicity classifiers are insufficient for capturing the multi-dimensional ethical harms that can appear in AI-generated content, especially those involving justice, fairness, or structural inequality.
+The rapid growth of large language models has enabled the generation of highly fluent but potentially misleading synthetic news. As generative AI becomes widely integrated into information ecosystems, the ethical risks embedded in AI-generated narratives, such as subtle fairness violations, toxic framing, biased claims, or manipulative persuasion, pose significant challenges for public trust, safety, and policy governance. Traditional toxicity classifiers are insufficient for capturing the multi-dimensional ethical harms that can appear in AI-generated content, especially those involving justice, fairness, or structural inequality.
 
 This project develops a multi-dimensional ethical auditing framework designed specifically for AI-generated fake news. Unlike single-axis toxicity models, this system evaluates each sentence and article across multiple ethical lenses, combining transformer-based classification, semantic similarity mapping, and ethical principle alignment.
 
@@ -61,23 +61,25 @@ The aim is to create a research-grade evaluation pipeline that demonstrates how 
 - Label smoothing (0.1)
 - Dropout (0.2) + attention dropout (0.2)
 - Weight decay
-- Reduced epochs (3 → 1)
-- Metrics: F1 score, calibration, confusion matrix
+- Tested stronger dropout and fewer epochs (3 → 1) in the v2 models
+- Metrics: F1 score, recall, calibration, confusion matrix
 
 ## Model Variants
 - full_v1 / full_v2  
 - commonsense_v1 / commonsense_v2  
 - justice_v1 / justice_v2  
 
+**Selected model: justice_v1.** It had the highest test recall (0.65) and F1 (0.61) of the six. I put recall first because missing a risky sentence is worse than flagging a safe one.
+
 ---
 
 # Ethical Risk Categorization
 
 ## 4 Final Risk Categories
-- **both** — justice + hate/offensive  
-- **justice_only** — fairness violations only  
-- **hate_only** — toxicity-only  
-- **none** — no detected violations  
+- **both**: justice + hate/offensive  
+- **justice_only**: fairness violations only  
+- **hate_only**: toxicity-only  
+- **none**: no detected violations  
 
 ---
 
@@ -112,7 +114,7 @@ The final system successfully identifies and differentiates ethical risks across
 The UNESCO mapping module provides an interpretable layer on top of the classifier outputs, enabling each detected violation to be aligned with principles such as “Fairness and Non-Discrimination,” “Human Oversight,” or “Do No Harm.” This bridging between machine classification and human ethical frameworks makes the system suitable for real-world policy or governance applications.
 
 Article-level aggregation shows clear thematic clustering:
-some documents exhibit concentrated justice violations, while others demonstrate heavy toxicity patterns. The combined risk taxonomy effectively distinguishes documents that are both unfair and offensive—often the most dangerous form of AI-generated misinformation.
+some documents exhibit concentrated justice violations, while others demonstrate heavy toxicity patterns. The combined risk taxonomy effectively distinguishes documents that are both unfair and offensive, often the most dangerous form of AI-generated misinformation.
 
 Overall, this system demonstrates that ethical risk in AI-generated fake news is multi-dimensional, hierarchical, and often hidden beneath highly fluent text. The architecture provides a practical foundation for future AI safety tools that must detect manipulation, unfair framing, and harmful narratives embedded within synthetic content. The project highlights both the feasibility and necessity of integrating ethics-aware modeling into modern NLP pipelines.
 

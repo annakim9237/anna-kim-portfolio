@@ -15,16 +15,18 @@ image: portfolio-thumbnail-08.png
  🔗[**Final Report (PDF)**](https://github.com/annakim9237/spark-reddit-ai-discourse-analysis/blob/main/GU-DSAN6000-FALL-TEAM05.pdf)
 ::: 
 
+**Team project (4 members), Fall 2025.** My part was topic modeling (LDA) and predicting post engagement and virality with Lasso and logistic regression.
+
 # Overview
 
 The rapid acceleration of generative AI adoption between 2023 and 2024 transformed online public discourse, with Reddit emerging as one of the most active, diverse, and influential platforms for AI-related conversations. Understanding how large communities react to, critique, and experiment with emerging AI models requires scalable computational methods that can handle massive volumes of unstructured text.
 
-This project builds a **distributed big data NLP and machine learning pipeline** to analyze over **3.6 billion Reddit comments** and **567 million submissions** across **15 AI-focused subreddits** over a 14-month window. The pipeline was deployed on a **multi-node Apache Spark cluster** on AWS EC2 (1 master, 3 workers), enabling high-throughput ETL processing, distributed NLP transformations, and parallel ML model training on datasets exceeding local-memory constraints.
+This project builds a **distributed big data NLP and machine learning pipeline** to analyze over **3.6 billion Reddit comments** and **567 million submissions** across **15 subreddits** (13 AI and technology communities, plus 2 general ones for comparison) over a 14-month window. The pipeline was deployed on a **multi-node Apache Spark cluster** on AWS EC2 (1 master, 3 workers), enabling high-throughput ETL processing, distributed NLP transformations, and parallel ML model training on datasets exceeding local-memory constraints.
 
 The goal of this analysis is twofold:
 
 1. **Capture large-scale patterns** in public discourse during a pivotal moment of AI mainstream adoption  
-   — sentiment trends, topic emergence, community segmentation, and engagement cycles.
+  sentiment trends, topic emergence, community segmentation, and engagement cycles.
 
 2. **Design a reproducible, cloud-scalable ML architecture** demonstrating industry-relevant distributed engineering skills, particularly for text-heavy workloads.
 
@@ -102,6 +104,6 @@ This project demonstrates that large-scale social media analysis requires both *
 
 The findings highlight that discourse around AI is not monolithic: technical communities focus heavily on model performance, benchmarks, and deployment challenges, while general-audience subreddits express broader themes such as job displacement, creativity, safety concerns, and AI’s societal impact. Temporal analysis further shows that community sentiment evolves alongside real-world AI releases and news events.
 
-This system provides a blueprint for large-scale online discourse monitoring—an approach increasingly relevant as AI adoption grows and public conversations become both more complex and more consequential. The architecture can be extended to real-time monitoring, predictive modeling of discussion dynamics, or comparative studies across social platforms.
+This system provides a blueprint for large-scale online discourse monitoring, an approach increasingly relevant as AI adoption grows and public conversations become both more complex and more consequential. The architecture can be extended to real-time monitoring, predictive modeling of discussion dynamics, or comparative studies across social platforms.
 
 ---

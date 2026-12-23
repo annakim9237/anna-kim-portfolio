@@ -4,7 +4,7 @@ title: ""
 
 ## Who I Am
 
-I am a Data Science M.S. student at American University with a strong interest in natural language processing, machine learning, and large-scale data analytics. My work focuses on transforming complex, real-world data into actionable insights while building responsible and interpretable AI systems.
+I am completing my M.S. in Data Science at American University (Dec 2026) and work as a Data Analyst (Internal Audit Intern) at UN Women. Before that, I was a data science intern at AARP and an internal audit data analyst intern at Ciena, and I started out as a backend developer in Seoul. My main interests are natural language processing, machine learning, and large-scale data analytics. My work focuses on transforming complex, real-world data into actionable insights while building responsible and interpretable AI systems.
 
 ---
 
