@@ -182,14 +182,15 @@ ul.task-list li input[type="checkbox"] {
 <div class="links">
 <p>🔗<a href="https://github.com/annakim9237/spark-reddit-ai-discourse-analysis"><strong>Source Code (Git)</strong></a> &nbsp;&nbsp; 🔗<a href="https://kim-anna.quarto.pub/dsan-6000-big-data-project/"><strong>Website</strong></a> &nbsp;&nbsp; 🔗<a href="https://github.com/annakim9237/spark-reddit-ai-discourse-analysis/blob/main/GU-DSAN6000-FALL-TEAM05.pdf"><strong>Final Report (PDF)</strong></a></p>
 </div>
+<p><strong>Team project (4 members), Fall 2025.</strong> My part was topic modeling (LDA) and predicting post engagement and virality with Lasso and logistic regression.</p>
 <section id="overview" class="level1">
 <h1>Overview</h1>
 <p>The rapid acceleration of generative AI adoption between 2023 and 2024 transformed online public discourse, with Reddit emerging as one of the most active, diverse, and influential platforms for AI-related conversations. Understanding how large communities react to, critique, and experiment with emerging AI models requires scalable computational methods that can handle massive volumes of unstructured text.</p>
-<p>This project builds a <strong>distributed big data NLP and machine learning pipeline</strong> to analyze over <strong>3.6 billion Reddit comments</strong> and <strong>567 million submissions</strong> across <strong>15 AI-focused subreddits</strong> over a 14-month window. The pipeline was deployed on a <strong>multi-node Apache Spark cluster</strong> on AWS EC2 (1 master, 3 workers), enabling high-throughput ETL processing, distributed NLP transformations, and parallel ML model training on datasets exceeding local-memory constraints.</p>
+<p>This project builds a <strong>distributed big data NLP and machine learning pipeline</strong> to analyze over <strong>3.6 billion Reddit comments</strong> and <strong>567 million submissions</strong> across <strong>15 subreddits</strong> (13 AI and technology communities, plus 2 general ones for comparison) over a 14-month window. The pipeline was deployed on a <strong>multi-node Apache Spark cluster</strong> on AWS EC2 (1 master, 3 workers), enabling high-throughput ETL processing, distributed NLP transformations, and parallel ML model training on datasets exceeding local-memory constraints.</p>
 <p>The goal of this analysis is twofold:</p>
 <ol type="1">
 <li><p><strong>Capture large-scale patterns</strong> in public discourse during a pivotal moment of AI mainstream adoption<br>
-— sentiment trends, topic emergence, community segmentation, and engagement cycles.</p></li>
+sentiment trends, topic emergence, community segmentation, and engagement cycles.</p></li>
 <li><p><strong>Design a reproducible, cloud-scalable ML architecture</strong> demonstrating industry-relevant distributed engineering skills, particularly for text-heavy workloads.</p></li>
 </ol>
 <p>By combining PySpark MLlib, lexicon-based sentiment analysis, topic modeling (LDA), multi-class classification, and temporal pattern extraction, this project reveals how AI discussions evolved across highly technical and general-consumer Reddit communities. More broadly, it demonstrates how distributed NLP systems can be applied to real-world, high-volume social data to extract meaningful structure at scale.</p>
@@ -304,7 +305,7 @@ ul.task-list li input[type="checkbox"] {
 <h1>Conclusion</h1>
 <p>This project demonstrates that large-scale social media analysis requires both <strong>distributed systems engineering</strong> and <strong>advanced NLP techniques</strong> to reveal meaningful insights hidden within billions of text records. By leveraging Apache Spark, AWS EC2, and scalable Python-based NLP operations, the pipeline efficiently processed multi-terabyte datasets that would have been infeasible on a single machine.</p>
 <p>The findings highlight that discourse around AI is not monolithic: technical communities focus heavily on model performance, benchmarks, and deployment challenges, while general-audience subreddits express broader themes such as job displacement, creativity, safety concerns, and AI’s societal impact. Temporal analysis further shows that community sentiment evolves alongside real-world AI releases and news events.</p>
-<p>This system provides a blueprint for large-scale online discourse monitoring—an approach increasingly relevant as AI adoption grows and public conversations become both more complex and more consequential. The architecture can be extended to real-time monitoring, predictive modeling of discussion dynamics, or comparative studies across social platforms.</p>
+<p>This system provides a blueprint for large-scale online discourse monitoring, an approach increasingly relevant as AI adoption grows and public conversations become both more complex and more consequential. The architecture can be extended to real-time monitoring, predictive modeling of discussion dynamics, or comparative studies across social platforms.</p>
 <hr>
 
 

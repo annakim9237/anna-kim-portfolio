@@ -180,11 +180,11 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="overview" class="level2">
 <h2 class="anchored" data-anchor-id="overview">Overview</h2>
-<p>Ensuring safe and habitable housing is an essential component of urban governance—especially in densely populated cities like Toronto, where aging infrastructure and socioeconomic disparities directly influence building quality. RentSafeTO is the city’s primary regulatory program for assessing rental apartment safety, covering a wide range of compliance categories including structural integrity, fire protection, pest management, waste disposal, lighting, ventilation, and general maintenance.</p>
+<p>Ensuring safe and habitable housing is an essential component of urban governance, especially in densely populated cities like Toronto, where aging infrastructure and socioeconomic disparities directly influence building quality. RentSafeTO is the city’s primary regulatory program for assessing rental apartment safety, covering a wide range of compliance categories including structural integrity, fire protection, pest management, waste disposal, lighting, ventilation, and general maintenance.</p>
 <p>However, the official inspection process is slow, reactive, and resource-intensive. Most renters and landlords must wait months before receiving inspection outcomes, and inspectors cannot feasibly assess thousands of properties at once. This creates a need for <strong>proactive, data-driven models that estimate building safety risk before formal inspections occur</strong>, allowing informed decision-making for renters, landlords, and municipal agents.</p>
-<p>This project develops a comprehensive <strong>machine learning pipeline</strong> analyzing <strong>11,760 Toronto apartment buildings</strong> across <strong>40 structural, historical, and environmental features</strong> provided through Toronto Open Data. The system predicts RentSafeTO safety outcomes—pass vs fail or high-risk vs compliant—using classical machine learning models paired with targeted feature engineering and imbalance mitigation strategies.</p>
-<p>The pipeline explores both regression and classification paradigms, using models such as Linear Regression, Random Forest Regression, Decision Trees with SMOTE, and K-Nearest Neighbors. Although regression models show extremely high goodness-of-fit (R² up to 0.98), they fail to capture the unique structure of RentSafeTO scoring—where perfect evaluations map to 100 points regardless of underlying weighted components. Instead, the SMOTE-enhanced decision tree classification approach provides a more interpretable, reliable, and balanced predictive framework, especially given the severe class imbalance in safety failures.</p>
-<p>Ultimately, this project demonstrates how regulatory datasets—often noisy, biased, and imbalanced—can be transformed into actionable safety insights that support tenants, policymakers, and property managers. It illustrates the practical challenges of urban analytics while showing how machine learning can augment existing inspection systems to improve equity, efficiency, and public well-being.</p>
+<p>This project develops a comprehensive <strong>machine learning pipeline</strong> analyzing <strong>11,760 Toronto apartment buildings</strong> across <strong>40 structural, historical, and environmental features</strong> provided through Toronto Open Data. The system predicts RentSafeTO safety outcomes, pass vs fail or high-risk vs compliant, using classical machine learning models paired with targeted feature engineering and imbalance mitigation strategies.</p>
+<p>The pipeline explores both regression and classification paradigms, using models such as Linear Regression, Random Forest Regression, Decision Trees with SMOTE, and K-Nearest Neighbors. Although regression models show extremely high goodness-of-fit (R² up to 0.98), they fail to capture the unique structure of RentSafeTO scoring, where perfect evaluations map to 100 points regardless of underlying weighted components. Instead, the SMOTE-enhanced decision tree classification approach provides a more interpretable, reliable, and balanced predictive framework, especially given the severe class imbalance in safety failures.</p>
+<p>Ultimately, this project demonstrates how regulatory datasets, often noisy, biased, and imbalanced, can be transformed into actionable safety insights that support tenants, policymakers, and property managers. It illustrates the practical challenges of urban analytics while showing how machine learning can augment existing inspection systems to improve equity, efficiency, and public well-being.</p>
 <hr>
 <iframe src="https://drive.google.com/file/d/13Qr9iWzZfhB7dFX5eqfO355DM0JyJ3q3/preview" width="640" height="480" allow="autoplay">
 </iframe>
@@ -232,15 +232,15 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="feature-engineering">Feature Engineering</h2>
 <p>Created predictive features from:</p>
 <ul>
-<li><strong>Building structure</strong> — floors, height, age<br>
+<li><strong>Building structure</strong>: floors, height, age<br>
 </li>
-<li><strong>Geography</strong> — ward, location clusters<br>
+<li><strong>Geography</strong>: ward, location clusters<br>
 </li>
-<li><strong>Management attributes</strong> — property type, ownership model<br>
+<li><strong>Management attributes</strong>: property type, ownership model<br>
 </li>
-<li><strong>Historical evaluation</strong> — past scores, frequency of audits<br>
+<li><strong>Historical evaluation</strong>: past scores, frequency of audits<br>
 </li>
-<li><strong>Violation categories</strong> — pest, fire, waste, structural, cleanliness</li>
+<li><strong>Violation categories</strong>: pest, fire, waste, structural, cleanliness</li>
 </ul>
 <hr>
 </section>
@@ -324,9 +324,9 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="conclusion" class="level2">
 <h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
-<p>This project demonstrates how machine learning can support regulatory systems by predicting building-level safety risks in a clear, interpretable, and operationally useful manner. Despite the inherent challenges of highly imbalanced datasets and the rigid scoring structure of RentSafeTO, the SMOTE-enhanced decision tree achieves balanced, realistic performance that aligns with real-world use cases. The model provides transparent, rule-based insights into why a building might be at risk—making it more useful to tenants, landlords, and policymakers than purely numerical regression models.</p>
+<p>This project demonstrates how machine learning can support regulatory systems by predicting building-level safety risks in a clear, interpretable, and operationally useful manner. Despite the inherent challenges of highly imbalanced datasets and the rigid scoring structure of RentSafeTO, the SMOTE-enhanced decision tree achieves balanced, realistic performance that aligns with real-world use cases. The model provides transparent, rule-based insights into why a building might be at risk, making it more useful to tenants, landlords, and policymakers than purely numerical regression models.</p>
 <p>The results reveal important structural patterns in Toronto’s rental market: older buildings, tall complexes, and properties with repeated historical violations show higher risk. Meanwhile, geographic disparities suggest that socioeconomic factors at the ward level may influence building maintenance quality and inspection frequency.</p>
-<p>More broadly, this project illustrates that <strong>urban safety analytics requires both technical rigor and social awareness</strong>. Machine learning alone cannot solve regulatory gaps, but it can dramatically enhance visibility into housing conditions, making data-driven governance more efficient and equitable. Future improvements—such as collecting more failure cases, integrating geospatial features, or applying gradient boosting methods—would further strengthen predictive performance and support fairer housing outcomes across Toronto.</p>
+<p>More broadly, this project illustrates that <strong>urban safety analytics requires both technical rigor and social awareness</strong>. Machine learning alone cannot solve regulatory gaps, but it can dramatically enhance visibility into housing conditions, making data-driven governance more efficient and equitable. Future improvements, such as collecting more failure cases, integrating geospatial features, or applying gradient boosting methods, would further strengthen predictive performance and support fairer housing outcomes across Toronto.</p>
 <hr>
 
 

@@ -190,7 +190,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="overview" class="level1">
 <h1>Overview</h1>
-<p>The rapid growth of large language models has enabled the generation of highly fluent but potentially misleading synthetic news. As generative AI becomes widely integrated into information ecosystems, the ethical risks embedded in AI-generated narratives—such as subtle fairness violations, toxic framing, biased claims, or manipulative persuasion—pose significant challenges for public trust, safety, and policy governance. Traditional toxicity classifiers are insufficient for capturing the multi-dimensional ethical harms that can appear in AI-generated content, especially those involving justice, fairness, or structural inequality.</p>
+<p>The rapid growth of large language models has enabled the generation of highly fluent but potentially misleading synthetic news. As generative AI becomes widely integrated into information ecosystems, the ethical risks embedded in AI-generated narratives, such as subtle fairness violations, toxic framing, biased claims, or manipulative persuasion, pose significant challenges for public trust, safety, and policy governance. Traditional toxicity classifiers are insufficient for capturing the multi-dimensional ethical harms that can appear in AI-generated content, especially those involving justice, fairness, or structural inequality.</p>
 <p>This project develops a multi-dimensional ethical auditing framework designed specifically for AI-generated fake news. Unlike single-axis toxicity models, this system evaluates each sentence and article across multiple ethical lenses, combining transformer-based classification, semantic similarity mapping, and ethical principle alignment.</p>
 <p>By integrating supervised models with embedding-based reasoning, the pipeline produces:</p>
 <ul>
@@ -242,8 +242,8 @@ ul.task-list li input[type="checkbox"] {
 <li>Label smoothing (0.1)</li>
 <li>Dropout (0.2) + attention dropout (0.2)</li>
 <li>Weight decay</li>
-<li>Reduced epochs (3 → 1)</li>
-<li>Metrics: F1 score, calibration, confusion matrix</li>
+<li>Tested stronger dropout and fewer epochs (3 → 1) in the v2 models</li>
+<li>Metrics: F1 score, recall, calibration, confusion matrix</li>
 </ul>
 </section>
 <section id="model-variants" class="level2">
@@ -255,6 +255,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
 <li>justice_v1 / justice_v2</li>
 </ul>
+<p><strong>Selected model: justice_v1.</strong> It had the highest test recall (0.65) and F1 (0.61) of the six. I put recall first because missing a risky sentence is worse than flagging a safe one.</p>
 <hr>
 </section>
 </section>
@@ -263,13 +264,13 @@ ul.task-list li input[type="checkbox"] {
 <section id="final-risk-categories" class="level2">
 <h2 class="anchored" data-anchor-id="final-risk-categories">4 Final Risk Categories</h2>
 <ul>
-<li><strong>both</strong> — justice + hate/offensive<br>
+<li><strong>both</strong>: justice + hate/offensive<br>
 </li>
-<li><strong>justice_only</strong> — fairness violations only<br>
+<li><strong>justice_only</strong>: fairness violations only<br>
 </li>
-<li><strong>hate_only</strong> — toxicity-only<br>
+<li><strong>hate_only</strong>: toxicity-only<br>
 </li>
-<li><strong>none</strong> — no detected violations</li>
+<li><strong>none</strong>: no detected violations</li>
 </ul>
 <hr>
 </section>
@@ -315,7 +316,7 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>The final system successfully identifies and differentiates ethical risks across justice-based fairness violations and hate/offensive toxicity. Sentence-level outputs reveal strong model sensitivity to biased or discriminatory framing, especially in cases where the model detects subtle justice-related inequalities without explicit hate speech. The multi-axis structure demonstrates that ethical harm is not monolithic: many sentences that appear non-toxic still fail justice metrics, highlighting the need for multi-dimensional evaluation beyond standard toxicity checks.</p>
 <p>The UNESCO mapping module provides an interpretable layer on top of the classifier outputs, enabling each detected violation to be aligned with principles such as “Fairness and Non-Discrimination,” “Human Oversight,” or “Do No Harm.” This bridging between machine classification and human ethical frameworks makes the system suitable for real-world policy or governance applications.</p>
-<p>Article-level aggregation shows clear thematic clustering: some documents exhibit concentrated justice violations, while others demonstrate heavy toxicity patterns. The combined risk taxonomy effectively distinguishes documents that are both unfair and offensive—often the most dangerous form of AI-generated misinformation.</p>
+<p>Article-level aggregation shows clear thematic clustering: some documents exhibit concentrated justice violations, while others demonstrate heavy toxicity patterns. The combined risk taxonomy effectively distinguishes documents that are both unfair and offensive, often the most dangerous form of AI-generated misinformation.</p>
 <p>Overall, this system demonstrates that ethical risk in AI-generated fake news is multi-dimensional, hierarchical, and often hidden beneath highly fluent text. The architecture provides a practical foundation for future AI safety tools that must detect manipulation, unfair framing, and harmful narratives embedded within synthetic content. The project highlights both the feasibility and necessity of integrating ethics-aware modeling into modern NLP pipelines.</p>
 <hr>
 
